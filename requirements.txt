@@ -1,0 +1,9 @@
+Django==5.2.8
+pandas==2.3.3
+numpy==2.3.4
+yfinance==0.2.66
+scikit-learn==1.6.0
+matplotlib==3.10.7
+beautifulsoup4==4.14.2
+requests==2.32.5
+
